@@ -1,10 +1,14 @@
+
 <p align="center">
   <img
     src="./Meghna_ppf.jpg"
     width="180"
+    height="180"
+    style="border-radius: 50%; object-fit: cover;"
     alt="Meghna's profile picture"
   />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+frontend+developer+exploring+backend.;%3E+learning+machine+learning+%26+computer+vision.;%3E+exploring+emerging+game+development+technologies." width="100%" alt="Typing introduction" />
