@@ -1,95 +1,74 @@
-
-<p align="center">
-
-  <a href="https://github.com/meghna30-wq">
-    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=meghna30-wq&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Learning%20by%20Building%20%C2%B7%20Web%20Projects%20%26%20Python&descSize=20&descAlignY=64" width="100%" alt="meghna30-wq" />
-  </a>
-
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+building+with+HTML%2C+CSS+%26+JavaScript.;%3E+exploring+React.;%3E+experimenting+with+Python." width="100%" alt="Building, learning and experimenting" />
-
+ <p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Meghna's profile banner" />
 </p>
 
 <p align="center">
-
-  <a href="https://github.com/meghna30-wq">
-    <img src="https://img.shields.io/badge/GitHub-meghna30--wq-A21517?style=for-the-badge" alt="GitHub" />
-  </a>
-
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+frontend+developer+exploring+backend.;%3E+learning+machine+learning+%26+computer+vision.;%3E+exploring+emerging+game+development+technologies." width="100%" alt="Typing introduction" />
 </p>
 
 <p align="center">
+  <a href="https://github.com/meghna30-wq">
+    <img src="https://img.shields.io/badge/GitHub-meghna30--wq-A21517?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-  <img src="https://img.shields.io/badge/10-Public_Repositories-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="10 public repositories" />
-
-  <img src="https://img.shields.io/badge/Focus-Web_Development-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Web development" />
-
-  <img src="https://img.shields.io/badge/Exploring-Python_%26_React-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Python and React" />
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20React-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Frontend skills" />
+  <img src="https://img.shields.io/badge/Exploring-Backend-A21517?style=for-the-badge&labelColor=0A0A0A" alt="Backend development" />
+  <img src="https://img.shields.io/badge/Interests-ML%20%26%20Computer%20Vision-E5EE4E?style=for-the-badge&labelColor=0A0A0A" alt="Machine learning and computer vision" />
 </p>
 
 ## 🧬 about
 
-```python
-me = {
-    "username": "meghna30-wq",
+```javascript
+const meghna = {
+    username: "meghna30-wq",
 
-    "focus": "building web projects and prototypes",
-
-    "exploring": [
-        "React",
+    skills: [
+        "HTML",
+        "CSS",
         "JavaScript",
-        "Python"
+        "React"
     ],
 
-    "projects": [
-        "Weather App",
-        "To-do App",
-        "BookMyShow Clone",
-        "Nexus AI Assistant"
+    currentlyLearning: [
+        "Backend Development",
+        "Machine Learning",
+        "Computer Vision"
     ],
 
-    "approach": "learning by building"
-}
+    exploring: [
+        "Emerging Game Development Technologies",
+        "Artificial Intelligence",
+        "New Technologies"
+    ],
+
+    mindset: "Learn, Build, Experiment, Repeat"
+};
 ```
 
-## 🌱 learning & building
+## 🌱 currently exploring
 
 <table>
   <tr>
-    <td width="36%" valign="top">
-      <b>HTML & CSS</b><br />
-      <sub>First web projects</sub>
-    </td>
-    <td valign="top">
-      Built introductory HTML projects and a BookMyShow interface clone using HTML and inline CSS.
-    </td>
+    <td width="32%" valign="top"><b>⚡ Frontend Development</b></td>
+    <td>Building web interfaces and exploring interactive experiences using HTML, CSS, JavaScript and React.</td>
   </tr>
   <tr>
-    <td width="36%" valign="top">
-      <b>JavaScript</b><br />
-      <sub>Interactive web development</sub>
-    </td>
-    <td valign="top">
-      Practised promises and debounce techniques through a beginner-level To-do application.
-    </td>
+    <td valign="top"><b>⚙️ Backend Development</b></td>
+    <td>Learning server-side development, APIs, databases and how complete web applications work behind the scenes.</td>
   </tr>
   <tr>
-    <td width="36%" valign="top">
-      <b>React</b><br />
-      <sub>Frontend exploration</sub>
-    </td>
-    <td valign="top">
-      Working through React projects and exercises with Vite.
-    </td>
+    <td valign="top"><b>🧠 Machine Learning</b></td>
+    <td>Exploring machine learning concepts and their practical applications.</td>
   </tr>
   <tr>
-    <td width="36%" valign="top">
-      <b>Python</b><br />
-      <sub>AI prototype exploration</sub>
-    </td>
-    <td valign="top">
-      Developed a chatbot prototype and explored conversational workflows and voice-assistant features.
-    </td>
+    <td valign="top"><b>👁️ Computer Vision</b></td>
+    <td>Exploring image processing, visual recognition and AI-powered computer vision technologies.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🎮 Game Development</b></td>
+    <td>Exploring emerging game development technologies and interactive digital experiences.</td>
   </tr>
 </table>
 
@@ -99,63 +78,82 @@ me = {
   <tr>
     <td width="50%" valign="top">
       <h3>🌦️ <a href="https://github.com/meghna30-wq/Weather-App">Weather App</a></h3>
-      <sub><b>Weather API integration</b></sub>
-      <p>A weather application providing real-time weather information for cities worldwide using the OpenWeather API, with dynamic API integration and error handling.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>OpenWeather API</code></p>
+      <sub>Weather application</sub>
+      <p>A web development project exploring weather information and API integration.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/meghna30-wq/nexus-ai-assistant">Nexus AI Assistant</a></h3>
-      <sub><b>Chatbot prototype</b></sub>
-      <p>A Python-based chatbot prototype exploring conversational workflows, user interface components and voice-assistant features.</p>
-      <p><code>Python</code> <code>CSS</code></p>
+      <sub>AI assistant prototype</sub>
+      <p>A Python-based project exploring chatbot and assistant functionality.</p>
+      <p><code>Python</code> <code>Web Technologies</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📝 <a href="https://github.com/meghna30-wq/To-do-App">To-do App</a></h3>
-      <sub><b>JavaScript practice</b></sub>
-      <p>A beginner-level task application built to explore JavaScript promises and debounce techniques.</p>
+      <sub>JavaScript project</sub>
+      <p>A task management application built while practising JavaScript concepts.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎟️ <a href="https://github.com/meghna30-wq/Clone-BookMyShow">BookMyShow Clone</a></h3>
-      <sub><b>First HTML project</b></sub>
-      <p>A BookMyShow interface clone created using HTML and inline CSS.</p>
+      <sub>Frontend practice</sub>
+      <p>A frontend interface recreation inspired by BookMyShow.</p>
       <p><code>HTML</code> <code>CSS</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>⚛️ <a href="https://github.com/meghna30-wq/Learn-React">Learn React</a></h3>
-      <sub><b>React learning repository</b></sub>
-      <p>A collection of React projects and exercises exploring modern frontend development.</p>
-      <p><code>React</code> <code>JavaScript</code> <code>Vite</code></p>
+      <sub>Frontend learning</sub>
+      <p>A repository for exploring React and practising frontend development.</p>
+      <p><code>React</code> <code>JavaScript</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📂 <a href="https://github.com/meghna30-wq?tab=repositories">More Work</a></h3>
-      <sub><b>Explore all repositories</b></sub>
-      <p>Browse the rest of my public repositories and experiments.</p>
+      <h3>📂 <a href="https://github.com/meghna30-wq?tab=repositories">More Projects</a></h3>
+      <sub>Explore my repositories</sub>
+      <p>More experiments, learning projects and development work.</p>
       <a href="https://github.com/meghna30-wq?tab=repositories">
-        <img src="https://img.shields.io/badge/explore_repositories-A21517?style=for-the-badge" alt="Explore repositories" />
+        <img src="https://img.shields.io/badge/explore_more-A21517?style=for-the-badge" alt="Explore more projects" />
       </a>
     </td>
   </tr>
 </table>
 
-## 🧰 stack
+## 🧰 tech stack
 
+<p align="center"><b>Frontend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,git,github&perline=7&theme=dark" alt="HTML, CSS, JavaScript, React, Python, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML CSS JavaScript React" />
 </p>
 
-<p align="center"><b>Learning something new, one project at a time.</b></p>
+<p align="center"><b>Programming & Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python Git GitHub VS Code" />
+</p>
+
+<p align="center"><b>Currently Exploring</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,opencv&theme=dark" alt="Backend and computer vision technologies" />
+</p>
+
+## 🌌 beyond the code
+
+<p align="center">
+  <i>Curious about how things work, excited about what technology can create, and always exploring what's next.</i>
+</p>
+
+<p align="center">
+  <b>Building beyond the browser. Exploring beyond boundaries.</b>
+</p>
 
 <p align="center">
   <a href="https://github.com/meghna30-wq">
-    <img src="https://img.shields.io/badge/visit_my_GitHub-A21517?style=for-the-badge" alt="Visit my GitHub" />
+    <img src="https://img.shields.io/badge/Explore%20My%20GitHub-A21517?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=one+commit+at+a+time.&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="One commit at a time" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=one%20commit%20at%20a%20time.&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="One commit at a time" />
 </p>
