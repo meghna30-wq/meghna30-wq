@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Meghna's profile banner" />
+  <img src="./Meghna_ppf.jpg" width="100%" alt="Meghna's profile banner" />
 </p>
 
 <p align="center">
