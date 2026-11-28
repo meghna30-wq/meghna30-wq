@@ -1,5 +1,9 @@
- <p align="center">
-  <img src="./Meghna_ppf.jpg" width="100%" alt="Meghna's profile banner" />
+<p align="center">
+  <img
+    src="./Meghna_ppf.jpg"
+    width="180"
+    alt="Meghna's profile picture"
+  />
 </p>
 
 <p align="center">
