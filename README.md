@@ -1,6 +1,14 @@
+
 <p align="center">
-  <img src="./Meghna_ppf.png" width="180" alt="Profile picture" />
+  <img
+    src="./Meghna_ppf.jpg"
+    width="180"
+    height="180"
+    style="border-radius: 50%; object-fit: cover;"
+    alt="Meghna's profile picture"
+  />
 </p>
+
 
 
 <p align="center">
